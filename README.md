@@ -1,6 +1,6 @@
 # tao-skills
 
-Claude Code skills for working through our process.
+Claude Code skills that make our process a little easier. Use with discretion.
 
 | Skill | Invoke | What it does |
 |---|---|---|
@@ -22,8 +22,6 @@ cp -R implement draft-pr review mergeup ef-migration-merge ~/.claude/skills/
 Or copy them into a repo's `.claude/skills/` folder to scope them to that repo. Then start a new Claude Code session.
 
 Every skill calls its own scripts through `${CLAUDE_SKILL_DIR}`, so they work from either location. This needs a recent Claude Code version.
-
-The AspenAI repo already ships `mergeup` and `ef-migration-merge` in its own `.claude/skills/`. Inside that repo you don't need to install those two.
 
 ## Prerequisites
 
